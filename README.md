@@ -8,9 +8,15 @@
 
 <p><b>Boksburg, South Africa · Founder @ Exception IO</b></p>
 
-<a href="https://myspazapos.co.za"><img src="https://img.shields.io/badge/Live_Product-MySpazaPOS-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-<a href="https://kamogelo.exceptionio.co.za"><img src="https://img.shields.io/badge/Portfolio-Exception_IO-0f2027?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:kamogelosekati16@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://myspazapos.co.za/">
+  <img src="https://img.shields.io/badge/🌐_Live_Product-myspazapos.co.za-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white" />
+</a>
+<a href="https://kamogelo.exceptionio.co.za">
+  <img src="https://img.shields.io/badge/Portfolio-Exception_IO-0f2027?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="mailto:kamogelosekati16@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -18,7 +24,9 @@
 
 ### ⚡ Short Bio
 
-I build offline-first, security-minded systems and ship them to production. Sole developer of **MySpazaPOS** — a live three-client POS platform (Spring Boot hub, Java Swing desktop till, native Android till) serving South African spaza shops.
+I build offline-first, security-minded systems and ship them to production. Sole developer of **[MySpazaPOS](https://myspazapos.co.za/)** — a live three-client POS platform (Spring Boot hub, Java Swing desktop till, native Android till) serving South African spaza shops.
+
+🔗 **Live Platform:** [https://myspazapos.co.za/](https://myspazapos.co.za/)
 
 ### 🛠️ Stack
 
