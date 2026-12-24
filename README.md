@@ -21,12 +21,13 @@
 </div>
 
 ---
-
 ### ⚡ About
 
-I design and ship production point-of-sale and business systems end to end — Spring Boot services, MySQL schemas, payment gateways, Java Swing terminals and native Android tills.
+I’m a developer from Boksburg who believes good software isn’t the one with the most features—it’s the one that still works when the power dips, the network drops, and a queue is waiting at the till.
 
-Sole developer of **[MySpazaPOS](https://myspazapos.co.za/)** — a live three-client POS platform serving South African spaza shops.
+I founded **Exception IO** to build practical merchant tools for South African township retail. That work became **[MySpazaPOS](https://myspazapos.co.za/)**, a live Point of Sale platform built for the realities of spaza shops: offline-first operation, transactional money logic that can’t double-charge, and interfaces simple enough to use during a rush.
+
+I own what I build end to end, from the database schema to the person behind the counter using the till. I’m security-minded, I ship to production, and I build for reliability over hype.
 
 🔗 **Live Product:** [https://myspazapos.co.za/](https://myspazapos.co.za/)  
 🔗 **Portfolio:** [https://kamogelo.exceptionio.co.za/](https://kamogelo.exceptionio.co.za/)
